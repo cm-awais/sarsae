@@ -1,8 +1,8 @@
 # Adapt or Sparsify? Foundation Models for Imbalanced SAR Ship Classification
 
 <p align="center">
-  <b><a href="https://arxiv.org/abs/XXXX.XXXXX">arXiv (coming soon)</a></b> |
-  <b><a href="WACV_PAPER_URL">WACVW Paper (coming soon)</a></b> |
+  <b><a href="https://github.com/cm-awais/sarsae">arXiv (coming soon)</a></b> |
+  <b><a href="https://github.com/cm-awais/sarsae">WACVW Paper (coming soon)</a></b> |
   <b><a href="https://github.com/cm-awais/sarsae">Code</a></b>
 </p>
 
